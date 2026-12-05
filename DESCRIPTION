@@ -1,0 +1,28 @@
+Package: stringSAS
+Type: Package
+Title: SAS-Inspired Character Manipulation Functions
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Geonhyeok", "Jeong",
+      email = "statsergeant@gmail.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Provides SAS-inspired character manipulation functions
+    for R users who regularly work with both SAS and R. Includes
+    functions for character compression, word extraction, substring
+    operations, concatenation, searching, and replacement. Supports
+    vectorized operations and integration with data manipulation
+    workflows.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.1
+NeedsCompilation: no
+Packaged: 2026-11-13 04:10:21 UTC; marri
+Author: Geonhyeok Jeong [aut, cre]
+Maintainer: Geonhyeok Jeong <statsergeant@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-05 15:00:02 UTC
